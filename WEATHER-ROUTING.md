@@ -55,7 +55,9 @@ Open **Marks & courses**, expand a course, and choose **Route this course** abov
 - **The current**, where the course has it, from Current Lab or the public current model.
 - **The course itself.** Every mark is rounded on its correct side.
 
-**Hold the last forecast hour.** If the race outlasts the forecast, the last hour's wind is held to the finish. Without it, a route that runs past the forecast stops there and says which model ended, and when.
+**When the forecast ends before the finish.** HRRR's runs often stop at 18 hours, short of a distance race. The route then carries on in the next model whose forecast reaches further, in the order HRRR, GFS, ECMWF, ICON, and the caption says when: "HRRR to Sun 18:00, then GFS". A correction you typed applies only to the model you typed it for.
+
+**Hold the last forecast hour.** If the race outlasts every forecast, the last hour's wind is held to the finish. Without it, a route that runs past the forecast stops there and says which model ended, and when.
 
 ---
 
