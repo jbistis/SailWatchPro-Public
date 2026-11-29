@@ -18,7 +18,7 @@ SailWatchPro's weather intelligence layer runs parallel to the existing GRIB inf
 | **Buoy observations** | What is actually happening at known stations? | Auto-fetched from NOAA/NDBC | SailWatchPro |
 | **Boat instruments** | What is the boat experiencing right now? | Real-time UDP from Expedition | SailWatchPro |
 
-The guiding principle: SailWatchPro owns execution intelligence (sail faster in the wind you have), not routing (where to go). Weather intelligence tells the navigator the forecast may be drifting — it does not say where to sail.
+The guiding principle when this layer was built: SailWatchPro owns execution intelligence (sail faster in the wind you have). Weather intelligence tells the navigator the forecast may be drifting — it does not say where to sail. Routing has since been added alongside it, before the start on the web and to the next mark on the iPad: see the [Weather Routing Guide](WEATHER-ROUTING.md).
 
 ---
 

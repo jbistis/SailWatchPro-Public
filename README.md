@@ -8,7 +8,7 @@
   <strong>Race from your boat's instruments, on iPad, iPhone and Apple Watch.</strong>
 </p>
 
-SailWatchPro is a sailboat racing app. It reads the boat's instruments, from Expedition Marine, an NMEA 2000 gateway, a B&G display network or the iPad's own GPS, and puts on deck what the crew needs: live dashboards, the start, the course and the next rounding, competitors, wind and weather, sails, and advisories that watch the conditions so nobody has to. After the race, the web app at [sailwatchpro.com](https://sailwatchpro.com) holds the logbook, the analysis and the program's planning.
+SailWatchPro is a sailboat racing app. It reads the boat's instruments, from Expedition Marine, an NMEA 2000 gateway, a B&G display network or the iPad's own GPS, and puts on deck what the crew needs: live dashboards, the start, the course and the next rounding, competitors, wind and weather, sails, and advisories that watch the conditions so nobody has to. Before the race, the web app at [sailwatchpro.com](https://sailwatchpro.com) routes the course on every forecast model; after it, the web app holds the logbook, the analysis and the program's planning.
 
 Expedition Marine is optional. A boat with no PC aboard runs SailWatchPro from an NMEA 2000 gateway, a B&G display network or the iPad's own GPS; a boat with Expedition gets the integration with it on top.
 
@@ -28,6 +28,7 @@ This repository holds the public documentation. SailWatchPro is on the [App Stor
 | [Troubleshooting Guide](TROUBLESHOOTING.md) | Red status indicators, nothing arriving from Expedition or the gateway, firewalls, Parallels. |
 | [Advisory Reference](ADVISORY-REFERENCE.md) | Every advisory: what triggers it, its thresholds and its wording. |
 | [Expedition Channels](EXPEDITION-CHANNELS.md) | The Expedition Marine channels to enable for the app and for the web app's log analysis. |
+| [Weather Routing Guide](WEATHER-ROUTING.md) | Routing the course before the start on the web: every model, comparing routes, how sure a route is, correcting the forecast, the boat's plan, and the racing rules. |
 | [Weather Intelligence Reference](WEATHER-INTELLIGENCE.md) | Technical notes on the forecast monitoring behind the wind and weather screens. |
 
 The `documents/` folder has sample files in the formats the web app imports: an Expedition polar, a sailmaker's crossover chart in Expedition's `.txt` and `.xml` forms, a performance crossover chart, and crew and competitor CSVs.
