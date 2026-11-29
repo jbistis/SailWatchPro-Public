@@ -31,6 +31,7 @@ Routing is on the web, at [sailwatchpro.com](https://sailwatchpro.com), under yo
 - [Room to Play the Shifts](#room-to-play-the-shifts)
 - [Correcting the Forecast](#correcting-the-forecast)
 - [Saved Routes and the Plan](#saved-routes-and-the-plan)
+- [Rounding Sides with Expedition](#rounding-sides-with-expedition)
 - [After the Race: Did the Forecast Happen?](#after-the-race-did-the-forecast-happen)
 - [Racing Rules](#racing-rules)
 - [Coming to the iPad](#coming-to-the-ipad)
@@ -119,6 +120,17 @@ The route's caption says the correction it used, for example "wind corrected: 30
 - **Make plan** marks the route the boat means to sail, one per course. **Unmark plan** clears it.
 
 A saved route is a snapshot: it says when its forecast was fetched, and a newer model run doesn't change it.
+
+---
+
+## Rounding Sides with Expedition
+
+The router rounds each mark on the side the course gives it, so the course needs its sides: leave to port, leave to starboard, or gate. On a boat that runs Expedition Marine, keep one course, in Expedition, with the proper roundings:
+
+- **Set the sides in Expedition's course,** or set them here and export the course to Expedition from **Marks & courses**. Importing Expedition's marks file brings Expedition's sides to the web, and never turns a side set here back into sail to mark.
+- **Expedition's warning is expected.** Its isochronal optimiser doesn't use sides: when you optimise it shows "Warning - The isochronal algorithm cannot leave marks to port or starboard" and routes to each mark as if it were sail to mark. Leave the sides set; SailWatchPro needs them.
+- **Where the two routes differ.** Near a mark left on one side, Expedition's route goes to the mark and SailWatchPro's goes round it, or straight past it when the mark lies off the line. That's expected: SailWatchPro's follows the sailing instructions.
+- **Check the map.** A mark with a side shows its rounding line on the route map. With no sides set (every mark sail to mark), the router sails to each mark, as Expedition's does.
 
 ---
 
