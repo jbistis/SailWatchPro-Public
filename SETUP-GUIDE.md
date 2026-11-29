@@ -129,6 +129,8 @@ SailWatchPro finds Expedition on the network by itself. You do not enter the PC'
 
 **Expedition in Parallels on a Mac.** The Windows virtual machine must be on the boat network itself, not hidden behind the Mac. On the Mac, not in Windows, open **Parallels → [the VM] → Configure → Hardware → Network → Source** and choose the Mac's actual Wi-Fi or Ethernet adapter, not **Shared Network**. The tell-tale of Shared Network is that Windows can ping the iPad but the iPad cannot ping Windows. Check the Windows IP again afterwards; it changes when the mode does, and the broadcast address with it.
 
+**Rounding sides on Expedition's marks.** In each course in Expedition, set every mark's rounding as the sailing instructions say: leave to port, leave to starboard, or gate. SailWatchPro's router rounds each mark on its side. Expedition's isochronal optimiser doesn't use sides: when you optimise, it shows "Warning - The isochronal algorithm cannot leave marks to port or starboard" and routes to each mark as if it were sail to mark. That's expected. Leave the sides set: they cost Expedition nothing, and SailWatchPro needs them. See the [Weather Routing Guide](WEATHER-ROUTING.md#rounding-sides-with-expedition).
+
 **Ports.** The two sides mirror each other:
 
 | Application | Rx Port (Receive) | Tx Port (Transmit) |
@@ -182,7 +184,7 @@ Still on the boat's page on the web:
 | **Events** | Create the regatta or race. Competitors are attached to an event. |
 | **Competitors** | Enter the fleet for the event. |
 | **Documents & config** | Three things here matter for setup. **Boat Info** holds the MMSI, sail number and call sign. **Boat Configuration** holds Length, Draft, Bow to GPS, Mast Height, Reaching Threshold from Target TWA, Minimum Tactical Wind and the wind bands; these drive distances in boat lengths, depth alerts and sailing-mode detection on every device. **AI / Weather Briefings** takes an Anthropic API key if you want AI briefings on the boat. The key stays on the server; no device holds it. The owner's Anthropic account is billed, roughly a cent per briefing. Create a key at https://platform.claude.com/settings/keys and fund it at https://platform.claude.com/settings/billing. |
-| **Marks & courses** | Optional. Marks and courses can also come straight from Expedition on the boat. |
+| **Marks & courses** | Optional. Marks and courses can also come straight from Expedition on the boat. To have them on the web too, for routing before the start, import Expedition's marks file here. A re-import keeps the rounding sides already set on the web, and takes any set in Expedition. |
 | **Channel names** | Optional. Rename Expedition's numbered user channels so they read sensibly on the dashboards. |
 
 Everything on this page flows to each device on Import Setup.
