@@ -52,7 +52,7 @@ Open **Marks & courses**, expand a course, and choose **Route this course** abov
 - **Start.** When the gun goes. The forecast reaches 48–72 hours ahead, enough for a race of a day and a half or more.
 - **Polar % day** and **Polar % night.** How much of the polar the boat sails, by day and after sunset.
 - **Margin under keel (m).** The route stays out of water too shallow for the boat's draft plus this margin, wherever the course has a depth grid. **Show shallow water** draws what that rules out.
-- **The current**, where the course has it, from Current Lab or the public current model.
+- **The current**, where the course has it: Current Lab where it covers; otherwise NOAA's tidal current predictions at the nearest station within 1.5 nm, for places like The Race, Plum Gut and Hell Gate; otherwise the public current model. The caption lists which were used.
 - **The course itself.** Every mark is rounded on its correct side.
 
 **When the forecast ends before the finish.** HRRR's runs often stop at 18 hours, short of a distance race. The route then carries on in the next model whose forecast reaches further, in the order HRRR, GFS, ECMWF, ICON, and the caption says when: "HRRR to Sun 18:00, then GFS". A correction you typed applies only to the model you typed it for.
