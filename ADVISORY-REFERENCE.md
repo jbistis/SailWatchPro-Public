@@ -176,13 +176,13 @@ Instruments+ or Expedition Connect. Most are raised while racing.
 - **Level:** Info or Warning
 - **What it tells you:** Heel is above or below the target for these conditions.
 - **What to do:** Depower if over, power up if under.
-- **Needs:** Heel sensor. Target heel from Expedition.
+- **Needs:** Heel sensor. Target heel from Expedition, or from the boat's heel polar when the app works out the race numbers itself.
 
 ### Excessive Rudder Angle
 - **Level:** Info or Warning
-- **What it tells you:** Upwind, you have been carrying a lot of rudder. At Warning level the rudder is acting as a brake.
+- **What it tells you:** Upwind, you have been carrying more rudder than the boat's target. At Warning level the rudder is acting as a brake.
 - **What to do:** Ease sheets, flatten sails or depower to balance the boat.
-- **Needs:** Rudder angle sensor.
+- **Needs:** Rudder angle sensor. The target is the upwind rudder angle set for the boat on the website (Polar performance), brought in by Import Setup; with none set, a general allowance is used.
 
 ### Forestay Load Off Target
 - **Level:** Info or Warning
